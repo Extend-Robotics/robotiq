@@ -25,4 +25,5 @@
     <!--DISABLE COLLISIONS: By default it is assumed that any link of the robot could potentially come into collision with any other link in the robot. This tag disables collision checking between a specified pair of links. -->
     <disable_collisions link1="hand_e_base_link" link2="hande_left_finger" reason="Adjacent"/>
     <disable_collisions link1="hand_e_base_link" link2="hande_right_finger" reason="Adjacent"/>
+    <disable_collisions link1="hande_left_finger" link2="hande_right_finger" reason="User"/>
 </robot>
